@@ -19,13 +19,13 @@ const paths = {
     </div>
     <div class="profile-name">{{ name }}</div>
     <div class="profile-title">
-      PhD Researcher in Computer Engineering at<br />
+      Computer Engineering @
       <a
         href="https://seas.harvard.edu/"
         target="_blank"
         rel="noopener"
         class="profile-institution-link"
-        >Harvard University</a
+        >Harvard</a
       >
     </div>
 
