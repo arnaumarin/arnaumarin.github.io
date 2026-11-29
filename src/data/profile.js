@@ -1,14 +1,8 @@
-// Identity, contact, socials, and the bio/funding HTML blocks.
+// Identity, socials, and the bio/funding HTML blocks.
 
 export const name = 'Arnau Marin-Llobet'
 export const tagline = 'PhD researcher at Harvard'
 export const photo = '/images/profile.png'
-
-// Email assembled at runtime (kept out of the static HTML source).
-export const emails = [
-  { user: 'amarinllobet', domain: 'g.harvard.edu', label: 'Harvard' },
-  { user: 'a.marinllobet', domain: 'gmail.com', label: 'Gmail' },
-]
 
 export const socials = [
   { label: 'GitHub', href: 'https://github.com/arnaumarin', icon: 'github' },

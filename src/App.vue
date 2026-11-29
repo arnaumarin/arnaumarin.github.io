@@ -29,11 +29,12 @@ const scholarUrl = 'https://scholar.google.com/citations?user=4tLG8zwAAAAJ&hl=en
         <!-- Bio -->
         <section class="section">
           <p v-for="(para, i) in bioHtml" :key="i" class="bio" v-html="para"></p>
-          <p class="funding-note" v-html="fundingHtml"></p>
         </section>
 
         <NewsList />
         <PublicationList />
+
+        <p class="funding-note" v-html="fundingHtml"></p>
       </div>
     </div>
   </main>

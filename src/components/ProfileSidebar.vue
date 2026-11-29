@@ -1,10 +1,5 @@
 <script setup>
-import { computed } from 'vue'
-import { name, photo, emails, socials } from '../data/profile.js'
-
-// Assemble mailto at runtime so the address isn't sitting in static HTML.
-const primaryEmail = computed(() => `${emails[0].user}@${emails[0].domain}`)
-const mailto = computed(() => `mailto:${primaryEmail.value}`)
+import { name, photo, socials } from '../data/profile.js'
 
 const paths = {
   github:
@@ -14,8 +9,6 @@ const paths = {
   x: 'M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.22-6.82-5.97 6.82H1.66l7.73-8.84L1.18 2.25h6.83l4.72 6.24 5.51-6.24zm-1.16 17.52h1.83L7.01 4.13H5.05l12.03 15.64z',
   scholar:
     'M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.84 3.77A8 8 0 0 1 12 9a8 8 0 0 1 7.16 4.27L24 9.5 12 0z',
-  mail:
-    'M2 4h20v16H2V4zm2 2v.4l8 5.2 8-5.2V6H4zm16 2.97-8 5.2-8-5.2V18h16V8.97z',
 }
 </script>
 
@@ -37,11 +30,6 @@ const paths = {
     </div>
 
     <div class="social-links">
-      <a :href="mailto" :aria-label="`Email ${primaryEmail}`" title="Email" class="social-link">
-        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
-          <path :d="paths.mail" fill="currentColor" />
-        </svg>
-      </a>
       <a
         v-for="s in socials"
         :key="s.label"
