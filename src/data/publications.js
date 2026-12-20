@@ -16,6 +16,23 @@ export default [
   // ── DL & Interpretability / AI safety ───────────────────────────
   {
     selected: true,
+    title: 'On the geometry of hierarchy: an empirical study in vision and language transformers.',
+    thumb: '/images/pub/hierarchy.png',
+    pubTags: [{ label: 'ICLR 2027', type: 'conference' }],
+    authorsHtml: '<strong>A. Marin-Llobet</strong>*, T. Fel*, M.J. Tarr, D.E. Ba.',
+    venueHtml: '<em>International Conference on Learning Representations (ICLR)</em>, 2027.',
+    tags: [{ label: 'DL & Interp.', type: 'dl' }],
+    cats: ['dl'],
+    links: [
+      { label: 'Project website', href: 'https://arnaumarin.github.io/hierarchy/' },
+      { label: 'arXiv', disabled: true },
+    ],
+    tldrHtml: `Across 48 vision, language, and vision–language transformers, semantic hierarchies emerge
+               naturally as nested linear subspaces, while the training objective shapes how much of
+               that hierarchy stays readable at the output.`,
+  },
+  {
+    selected: true,
     title: 'Individual parameters in weight-sparse transformers appear interpretable.',
     thumb: '/images/pub/weight-sparse.png',
     pubTags: [{ label: 'NeurIPS 2026', type: 'conference' }],
@@ -25,7 +42,6 @@ export default [
     cats: ['dl'],
     links: [
       { label: 'arXiv', href: 'https://arxiv.org/abs/2607.02964' },
-      { label: 'Workshop version', href: 'https://openreview.net/forum?id=Sx5Qth8Wmz' },
       { label: 'Project website', href: 'https://weightpedia.org/' },
     ],
     tldrHtml: `An empirical study showing that individual parameters of weight-sparse transformers

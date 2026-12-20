@@ -5,15 +5,12 @@
 export default [
   {
     date: 'Dec 2026',
-    html: `Two papers accepted at <strong>ICLR 2027</strong>! Our <a class="prose-link" href="https://arnaumarin.github.io/hierarchy/">paper</a>
-           on the geometry of hierarchy in vision and language transformers (with Thomas Fel, Mike Tarr, and Demba Ba),
-           and <a class="prose-link" href="https://xinhez.github.io/pace/">PaCE</a>, a concept-based interpretability
-           benchmark for pathology foundation models led by Xinhe Zhang.`,
-    links: [
-      { label: 'Hierarchy website', href: 'https://arnaumarin.github.io/hierarchy/' },
-      { label: 'Hierarchy paper', href: 'https://openreview.net/forum?id=rjGmCfxxWx' },
-      { label: 'PaCE website', href: 'https://xinhez.github.io/pace/' },
-    ],
+    html: `Two papers accepted at <strong>ICLR 2027</strong>! Our <a class="prose-link" href="https://arnaumarin.github.io/hierarchy/">hierarchy paper</a>
+           (with Thomas Fel, Mike Tarr, and Demba Ba) and <a class="prose-link" href="https://xinhez.github.io/pace/">PaCE</a> (with Xinhe Zhang).`,
+  },
+  {
+    date: 'Dec 2026',
+    html: `Attended the <a class="prose-link" href="https://cifar.ca/"><strong>CIFAR Neuroscience of Consciousness Winter School</strong></a>.`,
   },
   {
     date: 'Sep 2026',
@@ -23,6 +20,10 @@ export default [
       { label: 'arXiv', href: 'https://arxiv.org/abs/2607.02964' },
       { label: 'Project website', href: 'https://weightpedia.org/' },
     ],
+  },
+  {
+    date: 'Sep 2026',
+    html: `Selected for the <a class="prose-link" href="https://neuromatch.io/ai-sentience-scholars/"><strong>Neuromatch AI Sentience Scholars (AISS)</strong></a> program.`,
   },
   {
     date: 'Sep 2026',

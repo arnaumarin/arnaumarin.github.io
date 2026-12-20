@@ -515,6 +515,11 @@ button { font-family: inherit; }
   color: var(--c-accent);
   background: var(--c-accent-bg);
 }
+.pub-link-disabled {
+  opacity: 0.52;
+  cursor: default;
+  pointer-events: none;
+}
 
 .pub-card-inner {
   display: flex;

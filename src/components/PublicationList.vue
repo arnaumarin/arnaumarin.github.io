@@ -4,8 +4,8 @@ import pubs from '../data/publications.js'
 const selected = pubs.filter((p) => p.selected)
 const scholarUrl = 'https://scholar.google.com/citations?user=4tLG8zwAAAAJ&hl=en&oi=ao'
 
-// The title links to the paper's first listed URL.
-const mainHref = (p) => p.links?.[0]?.href
+// The title links to the paper's first active listed URL.
+const mainHref = (p) => p.links?.find((l) => l.href && !l.disabled)?.href
 </script>
 
 <template>
@@ -28,15 +28,23 @@ const mainHref = (p) => p.links?.[0]?.href
         <div class="pub-authors" v-html="p.authorsHtml"></div>
         <div class="pub-venue" v-html="p.venueHtml"></div>
         <div v-if="p.links && p.links.length" class="pub-links">
-          <a
-            v-for="l in p.links"
-            :key="l.label"
-            :href="l.href"
-            target="_blank"
-            rel="noopener"
-            class="pub-link"
-            >{{ l.label }}</a
-          >
+          <template v-for="l in p.links" :key="l.label">
+            <a
+              v-if="l.href && !l.disabled"
+              :href="l.href"
+              target="_blank"
+              rel="noopener"
+              class="pub-link"
+              >{{ l.label }}</a
+            >
+            <span
+              v-else
+              class="pub-link pub-link-disabled"
+              aria-disabled="true"
+              title="Coming soon"
+              >{{ l.label }}</span
+            >
+          </template>
         </div>
         </div>
         <img v-if="p.thumb" :src="p.thumb" :alt="p.title" class="pub-thumb" loading="lazy" />
