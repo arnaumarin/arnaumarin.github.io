@@ -197,7 +197,7 @@ button { font-family: inherit; }
   color: var(--c-text);
   letter-spacing: -.02em;
   line-height: 1.2;
-  margin-bottom: 4px;
+  margin-bottom: 12px;
 }
 .profile-title {
   font-size: .83rem;

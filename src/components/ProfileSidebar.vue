@@ -18,16 +18,6 @@ const paths = {
       <img :src="photo" :alt="name" />
     </div>
     <div class="profile-name">{{ name }}</div>
-    <div class="profile-title">
-      Computer Engineering @
-      <a
-        href="https://seas.harvard.edu/"
-        target="_blank"
-        rel="noopener"
-        class="profile-institution-link"
-        >Harvard</a
-      >
-    </div>
 
     <div class="social-links">
       <a
