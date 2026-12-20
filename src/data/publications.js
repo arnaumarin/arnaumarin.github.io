@@ -19,7 +19,7 @@ export default [
     title: 'On the geometry of hierarchy: an empirical study in vision and language transformers.',
     thumb: '/images/pub/hierarchy.png',
     pubTags: [{ label: 'ICLR 2027', type: 'conference' }],
-    authorsHtml: '<strong>A. Marin-Llobet</strong>*, T. Fel*, M.J. Tarr, D.E. Ba.',
+    authorsHtml: '<strong>A. Marin-Llobet</strong>, T. Fel, M.J. Tarr, D.E. Ba.',
     venueHtml: '<em>International Conference on Learning Representations (ICLR)</em>, 2027.',
     tags: [{ label: 'DL & Interp.', type: 'dl' }],
     cats: ['dl'],
