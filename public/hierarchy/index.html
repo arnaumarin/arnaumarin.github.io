@@ -153,11 +153,11 @@
   <div class="container narrow">
     <h2>TL;DR</h2>
     <ul>
-      <li>Vision and language models are never told that a <em>beagle</em> is a <em>dog</em> or a <em>mammal</em>, yet semantic hierarchies in training data emerge naturally inside their representations.</li>
-      <li>We test the <strong>nested subspace hypothesis</strong> across 48 networks — toy transformers, 20 vision encoders, and 22 language models — on WordNet concept taxonomies.</li>
-      <li><strong>Subspace containment</strong> asks whether a child concept's variation span lies inside its held-out parent's subspace. <strong>Subsumption firing</strong> asks whether the parent's feature fires whenever the child's does.</li>
-      <li>Tree-specific nesting emerges across architectures, follows semantic rather than biological taxonomies, grows or holds toward the output, and varies little with model size.</li>
-      <li><strong>Training objectives influence readout:</strong> language-supervised encoders (CLIP, SigLIP) and LLMs keep the parent firing on the child at the output, class-supervised ViTs retain part of it, and self-supervised encoders (DINOv2) lose most of it — more steeply in larger models.</li>
+      <li><strong>Nested linear subspaces, not single directions:</strong> across 48 networks (toy transformers, 20 vision encoders, and 22 LLMs), a child concept's variation span nests inside its held-out parent's linear subspace — even when models receive only leaf labels or no labels at all.</li>
+      <li><strong>Semantic, persistent, and distinct from competing geometries:</strong> tree-specific nesting tracks semantic taxonomy (WordNet) rather than biological taxonomy (NCBI reads at null), grows or holds toward the output, and rules out boxes, entailment cones, and Matryoshka coordinate prefixes.</li>
+      <li><strong>Training objectives influence output readout:</strong> whether the parent's feature still fires on the child at the output splits by objective — language-supervised encoders (CLIP, SigLIP) and LLMs keep it, class-supervised ViTs retain part of it, and self-supervised encoders (DINOv2) lose most of it after peaking mid-network.</li>
+      <li><strong>Scale amplifies the objective rather than creating hierarchy:</strong> subspace nesting varies little across orders of magnitude in model size, whereas DINOv2's output readout falls more steeply in larger models.</li>
+      <li><strong>Implications for interpretability and safety:</strong> probes, steering vectors, and sparse autoencoders should target nested spans (a coarse-to-fine ladder SAE recovers the tree far better than vanilla TopK), parent probes generalize to unseen subclasses (10–12&times; chance in vision; ~4.5&times; in GPT-2), and evaluating LLM residual streams requires shuffled parent–child controls to avoid anisotropy artefacts.</li>
     </ul>
   </div>
 </section>
