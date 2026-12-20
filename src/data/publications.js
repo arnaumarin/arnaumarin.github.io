@@ -27,7 +27,7 @@ export default [
       { label: 'Project website', href: 'https://arnaumarin.github.io/hierarchy/' },
       { label: 'arXiv', disabled: true },
     ],
-    tldrHtml: `Across 48 vision, language, and vision–language transformers, semantic hierarchies emerge
+    tldrHtml: `Across vision, language, and vision–language transformers, semantic hierarchies emerge
                naturally as nested linear subspaces, while the training objective shapes how much of
                that hierarchy stays readable at the output.`,
   },
