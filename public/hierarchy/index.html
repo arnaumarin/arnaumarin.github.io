@@ -78,7 +78,8 @@
 
   /* Figures and tables */
   figure { margin: 1.5rem 0; }
-  figure img { width: 100%; height: auto; display: block; border-radius: 8px; }
+  figure img, figure video { width: 100%; height: auto; display: block; border-radius: 8px; }
+  .teaser figure video { background: #ffffff; border: 1px solid var(--rule); border-radius: var(--radius); box-shadow: var(--shadow); aspect-ratio: 16 / 9; cursor: pointer; }
   figure.framed img { background: #ffffff; border: 1px solid var(--rule); padding: 10px; }
   figcaption { font-size: 0.9rem; color: var(--muted); text-align: center; margin-top: 0.75rem; }
   .split { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 1.5rem; }
@@ -146,8 +147,8 @@
 <div class="teaser">
   <div class="container">
     <figure>
-      <img src="static/images/fig_overview_teaser.png" alt="Four-panel overview of the study: (a) raw images and text pass through vision and language transformers while the hidden WordNet tree groups concepts into parent, unseen child, sibling, and unrelated nodes; (b) we fit each concept's PCA subspace and measure principal-angle containment of an unseen child subspace inside its held-out parent subspace built from siblings only; (c) held-out containment exceeds shuffled pairings to isolate tree-specific nesting across all model families; (d) output subsumption firing P(parent fires | child fires) depends on the training objective.">
-      <figcaption><strong>Measuring hierarchical geometry in vision and language transformers.</strong> (a) Raw images and text enter vision and language transformers while the WordNet tree (never shown during training) defines parent, unseen child, sibling, and unrelated concepts. (b) We estimate each parent's PCA subspace from its siblings alone and measure principal-angle containment (<span class="formula">mean cos<sup>2</sup>&theta;</span>) of the unseen child versus unrelated concepts. (c) Held-out containment beats shuffled parents across all architectures, while biological and random trees sit near zero. (d) Output subsumption firing depends on the training objective: VLMs and LLMs keep the parent firing on the child, class-supervised models retain part of it, and self-supervised encoders lose most of it at the output.</figcaption>
+      <video src="static/videos/hero_hierarchy.mp4" autoplay loop muted playsinline preload="auto" title="Click to pause or resume" onclick="this.paused ? this.play() : this.pause()" aria-label="Animated overview: (1) feed examples of dogs, unseen dogs, and a house into a model without showing the hierarchy; (2) unseen dogs land flat on the 'dog' subspace plane across all vision and language models while unrelated concepts point 83 degrees out of the plane; (3) testing whether 'dog' fires on unseen dogs across four training paradigms — CLIP (83%), Qwen/Llama (69%), ViT (67%), and DINOv2 (5%, while still remaining flat on the plane)."></video>
+      <figcaption><strong>Hierarchical geometry versus linear readout in vision and language transformers.</strong> (1) Raw images and text enter a transformer with no taxonomic supervision. (2) Across all model families, unseen child concepts (e.g., held-out dog breeds) land flat inside the parent's PCA subspace estimated from other children alone, while unrelated concepts point nearly orthogonally out of the plane. (3) Whether the linear parent detector still fires on unseen children at the output depends on the training objective — preserved by vision-language models (CLIP, 83%), text LLMs (Qwen / Llama, 69%), and class-supervised ViTs (67%), but largely lost in self-supervised encoders (DINOv2, 5%) despite remaining inside the parent subspace.</figcaption>
     </figure>
   </div>
 </div>
