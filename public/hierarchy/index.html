@@ -102,6 +102,13 @@
   .tgt-lang { color: #2659b8; }
 
   /* Citation */
+  .bib-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
+  .bib-tabs { display: inline-flex; gap: 4px; background: var(--band); padding: 4px; border-radius: 8px; border: 1px solid var(--rule); }
+  .bib-tab { border: none; background: transparent; color: var(--muted); font: 500 0.78rem var(--font-mono); padding: 5px 13px; border-radius: 6px; cursor: pointer; transition: background .15s, color .15s; }
+  .bib-tab:hover { color: var(--ink); }
+  .bib-tab.active { background: var(--surface); color: var(--accent); box-shadow: 0 1px 3px rgba(20, 20, 30, .08); }
+  .bib-ext { font: 500 0.78rem var(--font-mono); color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .15s; }
+  .bib-ext:hover { border-bottom-color: var(--accent); }
   .bibtex { position: relative; }
   .bibtex pre { background: var(--code-bg); color: var(--code-ink); border-radius: 10px; padding: 22px 24px; overflow-x: auto; font-family: var(--font-mono); font-size: 0.8rem; line-height: 1.65; }
   .copy { position: absolute; top: 12px; right: 12px; background: rgba(255, 255, 255, 0.08); color: var(--code-ink); border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 6px; padding: 5px 12px; font: 500 0.75rem var(--font-mono); cursor: pointer; }
@@ -365,6 +372,13 @@
 <section class="citation" id="citation">
   <div class="container narrow">
     <h2>Citation</h2>
+    <div class="bib-bar">
+      <div class="bib-tabs" role="tablist" aria-label="BibTeX format">
+        <button class="bib-tab active" type="button" role="tab" aria-selected="true" data-bib="iclr">ICLR 2027</button>
+        <button class="bib-tab" type="button" role="tab" aria-selected="false" data-bib="arxiv">arXiv</button>
+      </div>
+      <a class="bib-ext" href="https://arxiv.org/abs/2612.36231" target="_blank" rel="noopener">arXiv:2612.36231 &nearr;</a>
+    </div>
     <div class="bibtex">
       <button class="copy" id="copyBtn" type="button">Copy</button>
       <pre id="bib">@inproceedings{marinllobet2027hierarchy,
@@ -379,13 +393,46 @@
 </section>
 
 <footer>
-  <a href="https://openreview.net/forum?id=rjGmCfxxWx" target="_blank" rel="noopener">Paper</a> &middot; <a href="#citation">BibTeX</a> &middot; <a href="https://arnaumarin.github.io/">arnaumarin.github.io</a>
+  <a href="paper.pdf" target="_blank" rel="noopener">Paper</a> &middot; <a href="https://arxiv.org/abs/2612.36231" target="_blank" rel="noopener">arXiv</a> &middot; <a href="#citation">BibTeX</a> &middot; <a href="https://arnaumarin.github.io/">arnaumarin.github.io</a>
 </footer>
 
 <script>
   (function () {
     var btn = document.getElementById('copyBtn');
     var bib = document.getElementById('bib');
+    var tabs = document.querySelectorAll('.bib-tab');
+    var entries = {
+      iclr: [
+        '@inproceedings{marinllobet2027hierarchy,',
+        '  title     = {On the Geometry of Hierarchy: An Empirical Study in Vision and Language Transformers},',
+        '  author    = {Marin-Llobet, Arnau and Fel, Thomas and Tarr, Michael J. and Ba, Demba E.},',
+        '  booktitle = {International Conference on Learning Representations},',
+        '  year      = {2027}',
+        '}'
+      ].join('\n'),
+      arxiv: [
+        '@article{marinllobet2026hierarchy,',
+        '  title   = {On the Geometry of Hierarchy: An Empirical Study in Vision and Language Transformers},',
+        '  author  = {Marin-Llobet, Arnau and Fel, Thomas and Tarr, Michael J. and Ba, Demba E.},',
+        '  journal = {arXiv preprint arXiv:2612.36231},',
+        '  year    = {2026},',
+        '  url     = {https://arxiv.org/abs/2612.36231}',
+        '}'
+      ].join('\n')
+    };
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        var key = tab.getAttribute('data-bib');
+        if (!entries[key] || !bib) return;
+        bib.textContent = entries[key];
+        tabs.forEach(function (t) {
+          var active = t === tab;
+          t.classList.toggle('active', active);
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        if (btn) btn.textContent = 'Copy';
+      });
+    });
     if (!btn || !bib) return;
     btn.addEventListener('click', function () {
       var text = bib.textContent;
