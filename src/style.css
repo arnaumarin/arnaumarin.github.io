@@ -510,15 +510,57 @@ button { font-family: inherit; }
   background: var(--c-bg-2);
   transition: all var(--t);
 }
-.pub-link:hover {
+.pub-link:hover,
+.pub-link-active {
   border-color: var(--c-accent-border);
   color: var(--c-accent);
   background: var(--c-accent-bg);
+}
+button.pub-link {
+  cursor: pointer;
 }
 .pub-link-disabled {
   opacity: 0.52;
   cursor: default;
   pointer-events: none;
+}
+
+.pub-bibtex {
+  position: relative;
+  margin-top: 14px;
+  background: var(--c-bg-2);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+.pub-bibtex pre {
+  margin: 0;
+  padding-right: 64px;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: .74rem;
+  line-height: 1.55;
+  color: var(--c-text-2);
+}
+.pub-bibtex-copy {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 2px 9px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--c-border);
+  background: #fff;
+  color: var(--c-text-3);
+  font-size: .72rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--t);
+}
+.pub-bibtex-copy:hover,
+.pub-bibtex-copy.copied {
+  border-color: var(--c-accent-border);
+  color: var(--c-accent);
+  background: var(--c-accent-bg);
 }
 
 .pub-card-inner {
