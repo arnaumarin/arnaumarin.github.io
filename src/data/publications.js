@@ -100,7 +100,7 @@ export default [
     title: 'SpikeAgent: automated curation of neural recordings with reasoning-enabled LLM agents.',
     pubTags: [{ label: 'Nature Neuroscience', type: 'journal' }],
     authorsHtml: 'Z. Lin* and <strong>A. Marin-Llobet</strong>* et al.',
-    venueHtml: '<em>Nature Neuroscience</em>, accepted in principle, 2026.',
+    venueHtml: '<em>Nature Neuroscience</em>.',
     thumb: '/images/pub/spikeagent.png',
     tags: [{ label: 'Neuroscience', type: 'neuro' }, { label: 'AI for Discovery', type: 'ai4sci' }],
     cats: ['neuro', 'ai4sci'],
