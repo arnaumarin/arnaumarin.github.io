@@ -24,8 +24,8 @@ export default [
     tags: [{ label: 'DL & Interp.', type: 'dl' }],
     cats: ['dl'],
     links: [
+      { label: 'Paper', href: 'https://arxiv.org/abs/2612.36231' },
       { label: 'Project website', href: 'https://arnaumarin.github.io/hierarchy/' },
-      { label: 'arXiv', href: 'https://arxiv.org/abs/2612.36231' },
     ],
     tldrHtml: `Across vision, language, and vision–language transformers, semantic hierarchies emerge
                naturally as nested linear subspaces, while the training objective shapes how much of
@@ -41,7 +41,7 @@ export default [
     tags: [{ label: 'DL & Interp.', type: 'dl' }],
     cats: ['dl'],
     links: [
-      { label: 'arXiv', href: 'https://arxiv.org/abs/2607.02964' },
+      { label: 'Paper', href: 'https://arxiv.org/abs/2607.02964' },
       { label: 'Project website', href: 'https://weightpedia.org/' },
     ],
     tldrHtml: `An empirical study showing that individual parameters of weight-sparse transformers
@@ -57,8 +57,7 @@ export default [
     tags: [{ label: 'DL & Interp.', type: 'dl' }],
     cats: ['dl'],
     links: [
-      { label: 'ACL Anthology', href: 'https://aclanthology.org/2026.emnlp-main.1747/' },
-      { label: 'arXiv', href: 'https://arxiv.org/abs/2605.31556' },
+      { label: 'Paper', href: 'https://aclanthology.org/2026.emnlp-main.1747/' },
       { label: 'X thread', href: 'https://x.com/Arnauya/status/2090712173307969952' },
     ],
     tldrHtml: `On gender-ambiguous images, aligned VLMs collapse to “male” even for female-stereotyped
@@ -75,7 +74,7 @@ export default [
     tags: [{ label: 'DL & Interp.', type: 'dl' }, { label: 'AI for Discovery', type: 'ai4sci' }],
     cats: ['dl', 'ai4sci'],
     links: [
-      { label: 'Preprint', href: 'https://arxiv.org/abs/2605.01555' },
+      { label: 'Paper', href: 'https://arxiv.org/abs/2605.01555' },
       { label: 'GitHub', href: 'https://github.com/arnaumarin/InterpAgent' },
     ],
     tldrHtml: `Two cooperating agents — a FeatureFinder and a FeatureExplainer — autonomously discover
@@ -106,9 +105,9 @@ export default [
     tags: [{ label: 'Neuroscience', type: 'neuro' }, { label: 'AI for Discovery', type: 'ai4sci' }],
     cats: ['neuro', 'ai4sci'],
     links: [
-      { label: 'Preprint', href: 'https://www.biorxiv.org/content/10.1101/2025.02.11.637754v1' },
-      { label: 'GitHub', href: 'https://github.com/spikeagent/spikeagent' },
+      { label: 'Paper', href: 'https://www.biorxiv.org/content/10.1101/2025.02.11.637754v1' },
       { label: 'Project website', href: 'https://arnaumarin.github.io/spikeagent/' },
+      { label: 'GitHub', href: 'https://github.com/spikeagent/spikeagent' },
     ],
     tldrHtml: `A multimodal LLM agent that automates the full spike-sorting workflow — preprocessing,
                sorting, and visual curation — with step-by-step reasoning a human can audit.`,
@@ -123,7 +122,7 @@ export default [
     tags: [{ label: 'Neuroscience', type: 'neuro' }, { label: 'DL & Interp.', type: 'dl' }],
     cats: ['neuro', 'dl'],
     links: [
-      { label: 'arXiv', href: 'https://arxiv.org/abs/2606.18667' },
+      { label: 'Paper', href: 'https://arxiv.org/abs/2606.18667' },
       { label: 'GitHub', href: 'https://github.com/arnaumarin/neurrator' },
       { label: 'X thread', href: 'https://x.com/Arnauya/status/2067476793762947422' },
     ],
@@ -139,7 +138,7 @@ export default [
     thumb: '/images/pub/cellagent.png',
     tags: [{ label: 'Neuroscience', type: 'neuro' }, { label: 'AI for Discovery', type: 'ai4sci' }],
     cats: ['neuro', 'ai4sci'],
-    links: [{ label: 'Preprint', href: 'https://www.biorxiv.org/content/10.1101/2025.09.11.675660v1' }],
+    links: [{ label: 'Paper', href: 'https://www.biorxiv.org/content/10.1101/2025.09.11.675660v1' }],
     tldrHtml: `An AI agent that turns in vivo recordings into cell-type-specific BCIs: it infers the cell
                type behind each spike and validates its calls against spatial brain atlases and the
                literature.`,
@@ -203,7 +202,7 @@ export default [
     thumb: '/images/pub/autosort.png',
     tags: [{ label: 'Neuroscience', type: 'neuro' }],
     cats: ['neuro'],
-    links: [{ label: 'Preprint', href: 'https://www.biorxiv.org/content/10.1101/2024.10.14.618046v1' }],
+    links: [{ label: 'Paper', href: 'https://www.biorxiv.org/content/10.1101/2024.10.14.618046v1' }],
     tldrHtml: `AutoSort: an end-to-end multimodal model that turns months-long electrophysiology into
                stable, real-time neural decoding — no manual spike curation, robust as the recording
                changes over time.`,
