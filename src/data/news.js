@@ -5,8 +5,9 @@
 export default [
   {
     date: 'Dec 2026',
-    html: `Two papers accepted at <strong>ICLR 2027</strong>! Our <a class="prose-link" href="https://arnaumarin.github.io/hierarchy/">hierarchy paper</a>
-           (with Thomas Fel, Mike Tarr, and Demba Ba) and <a class="prose-link" href="https://xinhez.github.io/pace/">PaCE</a> (with Xinhe Zhang).`,
+    html: `Two papers accepted at <strong>ICLR 2027</strong>!<br />
+           Our <a class="prose-link" href="https://arnaumarin.github.io/hierarchy/">hierarchy paper</a>
+           (with Thomas Fel, Mike Tarr, and Demba Ba) and <a class="prose-link" href="https://xinhez.github.io/pace/">PaCE</a> (led by Xinhe Zhang).`,
   },
   {
     date: 'Dec 2026',
