@@ -25,7 +25,7 @@ export default [
     cats: ['dl'],
     links: [
       { label: 'Project website', href: 'https://arnaumarin.github.io/hierarchy/' },
-      { label: 'arXiv', disabled: true },
+      { label: 'arXiv', href: 'https://arxiv.org/abs/2612.36231' },
     ],
     tldrHtml: `Across vision, language, and vision–language transformers, semantic hierarchies emerge
                naturally as nested linear subspaces, while the training objective shapes how much of
